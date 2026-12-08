@@ -1,13 +1,15 @@
-
 {
   "name": "patrick-bot",
-  "version": "1.0.0",
-  "description": "Patrick Discord Bot",
+  "version": "2.0.0",
+  "description": "Patrick bot for Patrick's Editing Server",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
   },
   "dependencies": {
     "discord.js": "^14.25.1"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }
